@@ -63,6 +63,6 @@ Unlike TSCH, CSL works without network-wide time synchronization and hence avoid
 - net/mac/csl
   - Contains the actual MAC protocol
 
-# Additional documentation
+# Further Reading
 
 A paper about the secure Version of CSL is currently under review and not yet published. As soon as it is published, a link will be provided here.
