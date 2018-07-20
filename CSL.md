@@ -64,4 +64,4 @@ Unlike TSCH, CSL works without network-wide time synchronization and hence avoid
 
 # Additional documentation
 
-A detailed paper of the secure Version of CSL is currently under review and not yet published.
+A detailed paper of the secure Version of CSL is currently under review and not yet published. As soon as it is published, a link will be provided here.
