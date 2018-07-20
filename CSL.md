@@ -1,6 +1,6 @@
 # Overview
 
-Coordinated sampled listening (CSL) is a standardized MAC protocol for IEEE 802.15.4 networks. The rationale of CSL is to send a stream of "wake-up frames" prior to an actual "payload frame". Each of these wake-up frames contains the time when the transmission of the payload frame will begin. In a way, the stream of wake-up frames is thus a countdown to the actual transmission. Accordingly, the receiver of a wake-up frame can sleep until the transmission of the payload frame is about to begin.
+Coordinated sampled listening (CSL) is a standardized MAC protocol for IEEE 802.15.4 networks. The rationale of CSL is to send a stream of "wake-up frames" prior to an actual "payload frame". A wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin.
 
 # Usage
 
