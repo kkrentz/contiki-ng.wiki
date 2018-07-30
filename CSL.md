@@ -65,4 +65,5 @@ Unlike TSCH, CSL works without network-wide time synchronization and hence avoid
 
 # Further Reading
 
-A paper about the secure Version of CSL is currently under review and not yet published. As soon as it is published, a link will be provided here.
+- The [IEEE 802.15.4-2015](https://ieeexplore.ieee.org/document/7460875/) radio standard contains a detailed explanation of CSL
+- A paper about the secure Version of CSL (still under review and not yet published)
