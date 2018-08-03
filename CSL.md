@@ -2,15 +2,13 @@
 
 Coordinated sampled listening (CSL) is a standardized MAC protocol for IEEE 802.15.4 networks. The rationale of CSL is to send a stream of "wake-up frames" prior to an actual "payload frame". A wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin.
 
+# Supported Platforms
+
+Unfortunately, the asynchronous radio API is not yet available for all platforms, but only for CC2538-based platforms.
+
 # Usage
 
 This CSL implementation can be configured in one of two ways. First, it is possible to completely adhere to the standard. However, due to security vulnerabilities, this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures that were developed at the [HPI](https://hpi.de).
-
-In any case, it is first necessary to enable the asynchronous radio API by adding the following line to your `project-conf.h`.
-```c
-#include "cpu/cc2538/dev/cc2538-rf-async-autoconf.h"
-```
-This will enable the asynchronous radio API, which works without busy-waiting and hence operates much more energy-efficiently than the default radio API of Contiki-NG. Unfortunately, the asynchronous radio API is not yet available for all platforms, but only for CC2538-based platforms.
 
 ## Standards-Compliant Version
 
