@@ -4,7 +4,7 @@ Coordinated sampled listening (CSL) is a standardized MAC protocol for IEEE 802.
 
 # Supported Platforms
 
-Presently, only CC2538-based platforms are supported. In order to support other platforms, the asynchronous radio API has to be implemented.
+Presently, only CC2538-based platforms are supported.
 
 # Usage
 
