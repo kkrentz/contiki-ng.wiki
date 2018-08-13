@@ -12,7 +12,7 @@ This CSL implementation can be configured in one of two ways. First, it is possi
 
 ## Standards-Compliant Version
 
-Furthermore, for the standards-compliant configuration, the following line has to be added to your `project-conf.h`
+For the standards-compliant configuration, the following line has to be added to your `project-conf.h`
 ```c
 #include "net/mac/csl/csl-autoconf.h"
 ```
