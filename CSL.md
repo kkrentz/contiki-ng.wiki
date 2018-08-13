@@ -26,7 +26,7 @@ That's all.
 
 ## Secure Version
 
-For the secure configuration, a bit of extra effort is necessary. The following two lines have to be added to your `project-conf.h`:
+For the secure configuration, the following two lines have to be added to your `project-conf.h`:
 ```c
 #define CSL_CONF_COMPLIANT 0
 #include "net/mac/csl/csl-autoconf.h"
