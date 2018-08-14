@@ -8,26 +8,25 @@ This CSL implementation can be configured in one of two ways. First, it is possi
 
 ## Standards-Compliant Version
 
-For the standards-compliant configuration, the following line has to be added to your `project-conf.h`
+For the standards-compliant configuration, add the following line to your `project-conf.h`
 ```c
+/* auto-configures the link layer */
 #include "net/mac/csl/csl-autoconf.h"
 ```
-It will automatically configure Contiki-NG's link layer.
 
 Finally, in your Makefile, insert:
 ```
 MAKE_MAC = MAKE_MAC_CSL
 ```
-That's all.
 
 ## Secure Version
 
-For the secure configuration, the following two lines have to be added to your `project-conf.h`:
+For the secure configuration, add the following two lines to your `project-conf.h`:
 ```c
 #define CSL_CONF_COMPLIANT 0
 #include "net/mac/csl/csl-autoconf.h"
 ```
-and the following lines go to your Makefile:
+and the following lines to your Makefile:
 ```c
 MAKE_MAC = MAKE_MAC_CSL
 MODULES += os/net/security/akes
