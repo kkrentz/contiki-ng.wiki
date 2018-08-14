@@ -2,10 +2,6 @@
 
 Coordinated sampled listening (CSL) is a standardized MAC protocol for IEEE 802.15.4 networks. The rationale of CSL is to send a stream of "wake-up frames" prior to an actual "payload frame". A wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin.
 
-# Supported Platforms
-
-Presently, only CC2538-based platforms are supported.
-
 # Usage
 
 This CSL implementation can be configured in one of two ways. First, it is possible to completely adhere to the standard. However, due to security vulnerabilities, this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures that were developed at the [HPI](https://hpi.de).
@@ -60,6 +56,10 @@ Unlike TSCH, CSL works without network-wide time synchronization and hence avoid
   - Performs the establishment of pairwise session keys by means of predistributed cryptographic material
 - net/mac/csl
   - Contains the actual MAC protocol
+
+# Supported Platforms
+
+Presently, only CC2538-based platforms are supported.
 
 # Further Reading
 
