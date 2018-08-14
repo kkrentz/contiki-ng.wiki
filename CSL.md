@@ -39,7 +39,7 @@ MODULES += os/net/security/akes
 
 # Features
 
-Unlike TSCH, CSL works without network-wide time synchronization and hence avoids many of the vulnerabilities of TSCH in the first place. CSL also has many advantages over ContikiMAC, the most important one being that CSL does not depend on clear channel assements (CCAs) to detect incoming transmissions. This makes CSL easier to configure and more resilient to interference than ContikiMAC. Additionally, the secure version of CSL has the following key features:
+Unlike TSCH, CSL works without network-wide time synchronization and hence avoids many of the vulnerabilities of TSCH in the first place. CSL also has many advantages over ContikiMAC, the most important one being that CSL does not depend on clear channel assements (CCAs) to detect incoming transmissions. This makes CSL easier to configure and more resilient to interference than ContikiMAC. Additionally, the secure configuration of CSL features:
 - Low base energy consumption, e.g., 0.5% duty cycle when waking up 8 times per second
 - Low energy consumption at the sender side by learning the wake-up times of neighboring nodes
 - Burst forwarding for better throughput
