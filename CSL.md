@@ -25,6 +25,10 @@ For the secure configuration, add the following two lines to your `project-conf.
 ```c
 #define CSL_CONF_COMPLIANT 0
 #include "net/mac/csl/csl-autoconf.h"
+#define AKES_SINGLE_CONF_KEY { 0x00 , 0x01 , 0x02 , 0x03 , \
+                               0x04 , 0x05 , 0x06 , 0x07 , \
+                               0x08 , 0x09 , 0x0A , 0x0B , \
+                               0x0C , 0x0D , 0x0E , 0x0F }
 ```
 and the following lines to your Makefile:
 ```c
