@@ -10,7 +10,7 @@ This CSL implementation can be configured in one of two ways. First, it is possi
 
 For the standards-compliant configuration, add the following line to your `project-conf.h`
 ```c
-/* auto-configures the link layer */
+/* auto-configures the MAC layer */
 #include "net/mac/csl/csl-autoconf.h"
 ```
 
@@ -44,7 +44,7 @@ Unlike TSCH, CSL works without network-wide time synchronization and hence avoid
 - Burst forwarding for better throughput
 - Channel hopping for higher reliability
 - Acknowledged broadcast frames for higher reliability
-- High link layer security
+- High MAC layer security
   - Authentication of frames via pairwise session keys
   - Encryption of frames via pairwise session keys
   - Advanced replay protection, i.e., even delayed frames are recognized as replayed
