@@ -33,7 +33,7 @@ For the secure configuration, add the following two lines to your `project-conf.
 and the following lines to your Makefile:
 ```c
 MAKE_MAC = MAKE_MAC_CSL
-MODULES += os/net/security/akes
+MODULES += os/services/akes
 ```
 
 # Features
