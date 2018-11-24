@@ -67,4 +67,4 @@ Presently, only CC2538-based platforms are supported.
 # Further Reading
 
 - The [IEEE 802.15.4-2015](https://ieeexplore.ieee.org/document/7460875/) radio standard contains a detailed explanation of CSL
-- A preprint describing the secured version of CSL is available [here](https://www.researchgate.net/publication/328027684_Denial-of-Sleep_Defenses_for_IEEE_802154_Coordinated_Sampled_Listening_CSL)
+- [Paper](https://doi.org/10.1016/j.comnet.2018.10.021)
