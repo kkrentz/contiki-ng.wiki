@@ -51,7 +51,7 @@ Unlike TSCH, CSL works without network-wide time synchronization and hence avoid
   - Resistance to ding-dong ditching, i.e., injecting or replaying frames does not cause an increased energy consumption
   - Resistance to pulse-delay attacks, i.e., the learning of wake-up times is resistant to time synchronization attacks
   - Resilience to collision attacks, i.e., interfering with transmissions leads to less energy-consuming retransmissions compared to the standards-compliant version of CSL
-  - Resistance to fragment duplication attacks, i.e., compromised nodes can not corrupt fragmented IPv6 packets from uncompromised nodes
+  - Resistance to fragment duplication attacks, i.e., compromised nodes can not corrupt fragmented IPv6 packets originating from uncompromised nodes
 
 # Code structure
 
