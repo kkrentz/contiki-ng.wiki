@@ -41,8 +41,8 @@ MODULES += os/services/akes
 Two parameters should be tuned to your radio environment, namely the CCA threshold and the selection of channels. For example:
 
 ```c
-/* available 15.4 channels: 11, 12, 13, ..., 26 */
-/* choose a subset like follows (number of chosen channels must be a power of 2): */
+/* There are 16 IEEE 802.15.4 channels available: 11, 12, 13, ..., 26.
+   Choose a subset like follows (number of chosen channels must be a power of 2): */
 #define CSL_CONF_CHANNELS { 15 , 20 , 25 , 26 }
 #define CSL_CONF_CCA_THRESHOLD (-70) /* dBm */
 ```
