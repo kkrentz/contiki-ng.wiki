@@ -38,7 +38,7 @@ MODULES += os/services/akes
 
 ## Troubleshooting
 
-Three parameters should be tuned to your radio environment:
+Three parameters should be adapted to your radio environment:
 
 ```c
 /* There are 16 IEEE 802.15.4 channels available: 11, 12, 13, ..., 26.
