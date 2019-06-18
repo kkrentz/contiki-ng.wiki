@@ -51,9 +51,9 @@ Unlike TSCH, CSL works without network-wide time synchronization and hence avoid
 # Code structure
 
 - os/services/akes
-  - Establishes pairwise session keys
+  - The protocol for establishing session keys
 - os/net/mac/csl
-  - Contains the actual MAC protocol
+  - The CSL MAC protocol
 
 # Supported Platforms
 
