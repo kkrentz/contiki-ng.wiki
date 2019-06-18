@@ -45,13 +45,9 @@ Unlike TSCH, CSL works without network-wide time synchronization and hence avoid
 - Channel hopping for higher reliability
 - Acknowledged broadcast frames for higher reliability
 - High MAC layer security
-  - Authentication of frames via pairwise session keys
-  - Encryption of frames via pairwise session keys
+  - Authentication and encryption of frames via pairwise session keys
   - Advanced replay protection, i.e., even delayed frames are recognized as replayed
-  - Resistance to ding-dong ditching, i.e., injecting or replaying frames does not cause an increased energy consumption
-  - Resistance to pulse-delay attacks, i.e., the learning of wake-up times is resistant to time synchronization attacks
-  - Resilience to collision attacks, i.e., interfering with transmissions leads to less energy-consuming retransmissions compared to the standards-compliant version of CSL
-  - Resistance to fragment duplication attacks, i.e., compromised nodes can not corrupt fragmented IPv6 packets originating from uncompromised nodes
+  - Denial-of-sleep-resilient medium access control and pairwise session key establishment
 
 # Code structure
 
