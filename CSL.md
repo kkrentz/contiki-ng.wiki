@@ -36,7 +36,7 @@ MAKE_MAC = MAKE_MAC_CSL
 MODULES += os/services/akes
 ```
 
-# Troubleshooting
+## Troubleshooting
 
 Two parameters should be tuned to your radio environment, namely the CCA threshold and the selection of channels. For example:
 
