@@ -44,6 +44,7 @@ Two parameters should be tuned to your radio environment, namely the CCA thresho
 /* There are 16 IEEE 802.15.4 channels available: 11, 12, 13, ..., 26.
    Choose a subset like follows (number of chosen channels must be a power of 2): */
 #define CSL_CONF_CHANNELS { 15 , 20 , 25 , 26 }
+/* If the CCA threshold is too low, IEEE 802.15.4 may end up staying quiet. */
 #define CSL_CONF_CCA_THRESHOLD (-70) /* dBm */
 ```
 
