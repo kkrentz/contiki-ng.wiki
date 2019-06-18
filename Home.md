@@ -46,6 +46,8 @@ Two parameters should be tuned to your radio environment, namely the CCA thresho
 #define CSL_CONF_CHANNELS { 15 , 20 , 25 , 26 }
 /* If the CCA threshold is too low, IEEE 802.15.4 nodes may end up sending never. */
 #define CSL_CONF_CCA_THRESHOLD (-70) /* dBm */
+/* The output power defines the communication range. */
+#define CSL_CONF_OUTPUT_POWER (0) /* dBm */
 ```
 
 # Features
