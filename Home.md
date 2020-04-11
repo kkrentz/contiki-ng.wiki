@@ -76,5 +76,5 @@ Presently, only CC2538-based platforms are supported.
 # Further Reading
 
 - The [IEEE 802.15.4-2015](https://ieeexplore.ieee.org/document/7460875/) radio standard contains a detailed explanation of CSL
-- [Scientific paper](https://doi.org/10.1016/j.comnet.2018.10.021)
-- [German article](https://www.heise.de/developer/artikel/Low-Power-Funk-nach-IEEE-802-15-4-Angriffe-und-Abwehr-4494899.html)
+- [Scientific Discussion](https://doi.org/10.25932/publishup-43930)
+- [Brief Overview (German)](https://www.heise.de/developer/artikel/Low-Power-Funk-nach-IEEE-802-15-4-Angriffe-und-Abwehr-4494899.html)
