@@ -65,9 +65,9 @@ Our secure version of CSL features:
 # Code structure
 
 - os/services/akes
-  - The protocol for establishing session keys
+  - Contains the protocol for establishing session keys
 - os/net/mac/csl
-  - The CSL MAC protocol
+  - Contains the CSL MAC protocol
 
 # Supported Platforms
 
