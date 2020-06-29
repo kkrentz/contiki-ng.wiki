@@ -6,7 +6,7 @@ CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is 
 
 # Usage
 
-This CSL implementation can be configured in one of two ways. First, it is possible to completely adhere to the standard. However, due to security vulnerabilities, this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures that were developed at the [HPI](https://hpi.de).
+This CSL implementation can be configured in one of two ways. First, it is possible to completely adhere to the standard. However, due to security vulnerabilities, this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures that were developed at the [HPI](https://hpi.de). These additional security measures are further described in [my dissertation](https://doi.org/10.25932/publishup-43930) or and in this [German article](https://www.heise.de/developer/artikel/Low-Power-Funk-nach-IEEE-802-15-4-Angriffe-und-Abwehr-4494899.html).
 
 ## Standards-Compliant Version
 
@@ -74,9 +74,3 @@ Our secure version of CSL features:
 # Supported Platforms
 
 Presently, only CC2538-based platforms are supported.
-
-# Further Reading
-
-- The [IEEE 802.15.4-2015](https://ieeexplore.ieee.org/document/7460875/) radio standard contains a detailed explanation of CSL
-- [Scientific Discussion](https://doi.org/10.25932/publishup-43930)
-- [Brief Overview (German)](https://www.heise.de/developer/artikel/Low-Power-Funk-nach-IEEE-802-15-4-Angriffe-und-Abwehr-4494899.html)
