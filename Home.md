@@ -1,6 +1,8 @@
-# Overview
+This page is meant as an entry point to my implementation of Coordinated sampled listening (CSL) for Contiki-NG. 
 
-This page is meant as an entry point to my implementation of Coordinated sampled listening (CSL) for Contiki-NG. CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of _wake-up frames_ prior to an actual _payload frame_. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin.
+# CSL
+
+CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of _wake-up frames_ prior to an actual _payload frame_. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin.
 
 # Usage
 
