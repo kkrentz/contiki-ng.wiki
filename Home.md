@@ -2,7 +2,7 @@ This page is meant as an entry point to my implementation of Coordinated sampled
 
 # CSL
 
-CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of _wake-up frames_ prior to an actual _payload frame_. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin. For further information about CSL, I recommend reading the corresponding section in the [IEEE 802.15.4-2015 radio standard](https://ieeexplore.ieee.org/document/7460875/).
+CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of wake-up frames prior to an actual payload frame. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin. For further information about CSL, I recommend reading the corresponding section in the [IEEE 802.15.4-2015 radio standard](https://ieeexplore.ieee.org/document/7460875/).
 
 # Usage
 
