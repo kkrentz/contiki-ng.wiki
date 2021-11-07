@@ -38,9 +38,9 @@ MAKE_MAC = MAKE_MAC_CSL
 MODULES += os/services/akes
 ```
 
-## MAB-based Channel Hopping
+## ML-based Channel Hopping
 
-For better reliability, enable MAB-based channel hopping:
+For better reliability, enable ML-based channel hopping:
 ```c
 #define CSL_CHANNEL_SELECTER_CONF_WITH_D_UCB 1
 ```
@@ -67,6 +67,7 @@ My secure version of CSL features:
   - Authentication and encryption of frames via pairwise session keys
   - Advanced replay protection, i.e., even delayed frames are recognized as replayed
   - Denial-of-sleep-resilient medium access control and pairwise session key establishment
+- NEW: ML-based channel hopping
 
 # Code structure
 
