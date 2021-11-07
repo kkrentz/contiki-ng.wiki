@@ -44,7 +44,7 @@ For better reliability (at the cost of higher latencies), enable ML-based channe
 ```c
 #define CSL_CHANNEL_SELECTER_CONF_WITH_D_UCB 1
 ```
-Otherwise, blind channel hopping is used.
+By default, blind channel hopping is used.
 
 ## Troubleshooting
 
