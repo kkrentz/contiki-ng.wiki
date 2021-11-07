@@ -40,7 +40,7 @@ MODULES += os/services/akes
 
 ## ML-based Channel Hopping
 
-For better reliability, enable ML-based channel hopping:
+For better reliability (at the cost of higher latencies), enable ML-based channel hopping:
 ```c
 #define CSL_CHANNEL_SELECTER_CONF_WITH_D_UCB 1
 ```
