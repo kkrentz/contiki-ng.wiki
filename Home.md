@@ -62,12 +62,11 @@ My secure version of CSL features:
 - Low base energy consumption, e.g., 0.5% duty cycle when waking up 8 times per second
 - Low energy consumption at the sender side by learning the wake-up times of neighboring nodes, as well as the clock drifts compared to neighboring nodes
 - Burst forwarding for better throughput
-- Channel hopping and acknowledged broadcast frames for higher reliability
+- ML-based channel hopping and acknowledged broadcast frames for higher reliability
 - High MAC layer security
   - Authentication and encryption of frames via pairwise session keys
   - Advanced replay protection, i.e., even delayed frames are recognized as replayed
   - Denial-of-sleep-resilient medium access control and pairwise session key establishment
-- NEW: ML-based channel hopping
 
 # Code structure
 
