@@ -13,7 +13,7 @@ This CSL implementation can be configured in one of two ways. First, it is possi
 For the standards-compliant configuration, add the following line to your `project-conf.h`
 ```c
 /* auto-configures the MAC layer */
-#include "net/mac/csl/csl-autoconf.h"
+#include "net/mac/csl/csl-autoconf.inc"
 ```
 
 Finally, in your Makefile, insert:
@@ -26,7 +26,7 @@ MAKE_MAC = MAKE_MAC_CSL
 For the secure configuration, add the following two lines to your `project-conf.h`:
 ```c
 #define CSL_CONF_COMPLIANT 0
-#include "net/mac/csl/csl-autoconf.h"
+#include "net/mac/csl/csl-autoconf.inc"
 #define AKES_SINGLE_CONF_KEY { 0x00 , 0x01 , 0x02 , 0x03 , \
                                0x04 , 0x05 , 0x06 , 0x07 , \
                                0x08 , 0x09 , 0x0A , 0x0B , \
@@ -38,14 +38,18 @@ MAKE_MAC = MAKE_MAC_CSL
 MODULES += os/services/akes
 ```
 
+## MAB-based Channel Hopping
+
+For better reliability, enable MAB-based channel hopping:
+```c
+#define CSL_CHANNEL_SELECTER_CONF_WITH_D_UCB 1
+```
+
 ## Troubleshooting
 
-Three parameters should be adapted to your radio environment:
+Two parameters might need to be adapted to your radio environment:
 
 ```c
-/* There are 16 IEEE 802.15.4 channels available: 11, 12, 13, ..., 26.
-   Choose a subset like follows (number of chosen channels must be a power of 2): */
-#define CSL_CONF_CHANNELS { 15 , 20 , 25 , 26 }
 /* If the CCA threshold is too low, IEEE 802.15.4 nodes may end up sending never. */
 #define CSL_CONF_CCA_THRESHOLD (-70) /* dBm */
 /* The output power defines the communication range. */
