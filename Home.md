@@ -42,7 +42,7 @@ MODULES += os/services/akes
 
 For better reliability (at the cost of higher latencies), enable ML-based channel hopping:
 ```c
-#define CSL_CHANNEL_SELECTER_CONF_WITH_D_UCB 1
+#define CSL_CHANNEL_SELECTOR_CONF_WITH_D_UCB 1
 ```
 By default, blind channel hopping is used.
 
