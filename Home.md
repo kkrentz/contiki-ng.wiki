@@ -66,16 +66,16 @@ My secure version of CSL features:
 - (ML-based) channel hopping and acknowledged broadcast frames for higher reliability
 - High MAC layer security
   - Authentication and encryption of frames via pairwise session keys
-  - Advanced replay protection, i.e., even delayed frames are recognized as replayed
+  - Strong freshness, i.e., even delayed frames are recognized as replayed
   - Denial-of-sleep-resilient medium access control and pairwise session key establishment
 
 # Code structure
 
-- os/services/akes
-  - Contains the protocol for establishing session keys
-- os/net/mac/csl
+- [os/services/akes](https://github.com/kkrentz/contiki-ng/tree/master/os/services/akes)
+  - Contains the adaptive key establishment scheme (AKES)
+- [os/net/mac/csl](https://github.com/kkrentz/contiki-ng/tree/master/os/net/mac/csl)
   - Contains the CSL MAC protocol
 
 # Supported Platforms
 
-Presently, only CC2538-based platforms are supported.
+CC2538-based platforms are supported. I am working to support the Cooja motes, too. This will enable running simulations and regression tests.
