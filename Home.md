@@ -78,4 +78,4 @@ My secure version of CSL features:
 
 # Supported Platforms
 
-CC2538-based platforms are supported. I am working to support the Cooja motes, too. This will enable running simulations and regression tests.
+CC2538-based platforms are supported. I am working to support [Cooja](https://github.com/kkrentz/cooja), too. This will enable simulations and advanced regression tests.
