@@ -56,6 +56,7 @@ Two parameters might need to be adapted to your radio environment:
 /* The output power defines the communication range. */
 #define CSL_CONF_OUTPUT_POWER (0) /* dBm */
 ```
+Autoconfiguring these parameters seems possible, but entails some security risks I plan to look into.
 
 # Features
 
