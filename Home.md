@@ -1,12 +1,10 @@
-This page is meant as an entry point to my implementation of Coordinated sampled listening (CSL) for Contiki-NG. 
-
 # CSL
 
-CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of wake-up frames prior to an actual payload frame. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin. For further information about CSL, I recommend reading the corresponding section in the [IEEE 802.15.4-2015 radio standard](https://ieeexplore.ieee.org/document/7460875/).
+CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of wake-up frames prior to an actual payload frame. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin. CSL is, e.g., used in Thread, the foundation of Matter. Note that this CSL implementation is currently limited to the configuration `macCslInterval=0`. This is the most energy-efficient configuration of CSL since it obviates data request frames and enables shorter periodic wake ups.
 
 # Usage
 
-This CSL implementation can be configured in one of two ways. First, it is possible to completely adhere to the standard. However, due to security vulnerabilities, this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures that were developed at the [HPI](https://hpi.de). These additional security measures are further described in [my dissertation](https://doi.org/10.25932/publishup-43930) and in a [German article](https://www.heise.de/developer/artikel/Low-Power-Funk-nach-IEEE-802-15-4-Angriffe-und-Abwehr-4494899.html).
+There are two main ways to use this CSL implementation. First, it is possible to completely adhere to the standard. However, due to security vulnerabilities (even when enabling IEEE 802.15.4 security), this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures.
 
 ## Standards-Compliant Version
 
@@ -56,11 +54,11 @@ Two parameters might need to be adapted to your radio environment:
 /* The output power defines the communication range. */
 #define CSL_CONF_OUTPUT_POWER (0) /* dBm */
 ```
-Autoconfiguring these parameters seems possible, but entails some security risks I plan to look into.
+An autoconfiguration of these parameters is planned.
 
 # Features
 
-My secure version of CSL features:
+The secure version of CSL features:
 - Low base energy consumption, e.g., 0.5% duty cycle when waking up 8 times per second
 - Low energy consumption at the sender side by learning the wake-up times of neighboring nodes, as well as the clock drifts compared to neighboring nodes
 - Burst forwarding for better throughput
@@ -81,3 +79,7 @@ My secure version of CSL features:
 
 - CC2538-based platforms
 - [Cooja](https://github.com/kkrentz/cooja) motes
+
+# Further Reading
+- [Standards-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
+- [Secure CSL](https://doi.org/10.25932/publishup-43930)
