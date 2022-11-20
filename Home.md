@@ -54,7 +54,6 @@ Two parameters might need to be adapted to your radio environment:
 /* The output power controls the communication range. */
 #define CSL_CONF_OUTPUT_POWER (0) /* dBm */
 ```
-An autoconfiguration of these parameters is planned.
 
 # Features
 
@@ -79,6 +78,11 @@ The secure version of CSL features:
 
 - CC2538-based platforms
 - [Cooja](https://github.com/kkrentz/cooja) motes
+
+# TODOs
+
+- Skip wake-up sequence when communicating with always-on motes
+- Autoconfigure CCA threshold and output power
 
 # Further Reading
 - [Standards-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
