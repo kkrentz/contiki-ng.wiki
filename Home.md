@@ -4,9 +4,9 @@ CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is 
 
 # Configuration
 
-There are two main ways to use this CSL implementation. First, it is possible to completely adhere to the standard. However, due to security vulnerabilities (even when enabling IEEE 802.15.4 security), this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures.
+There are two main ways to use this CSL implementation. First, it is possible to completely adhere to the IEEE 802.15.4 standard. However, due to security vulnerabilities (even when enabling IEEE 802.15.4 security), this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures.
 
-## Standards-Compliant Version
+## IEEE 802.15.4-Compliant Version
 
 For the standards-compliant configuration, add the following line to your `project-conf.h`
 ```c
