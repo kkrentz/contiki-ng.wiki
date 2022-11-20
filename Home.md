@@ -2,7 +2,7 @@
 
 CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of wake-up frames prior to an actual payload frame. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin. CSL is, e.g., used in Thread, the foundation of Matter. Note that this CSL implementation is currently limited to the configuration `macCslInterval=0`. This is the most energy-efficient configuration of CSL since it obviates data request frames and enables shorter periodic wake ups.
 
-# Usage
+# Configuration
 
 There are two main ways to use this CSL implementation. First, it is possible to completely adhere to the standard. However, due to security vulnerabilities (even when enabling IEEE 802.15.4 security), this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures.
 
@@ -35,8 +35,6 @@ and the following lines to your Makefile:
 MAKE_MAC = MAKE_MAC_CSL
 MODULES += os/services/akes
 ```
-
-## ML-based Channel Hopping
 
 For better reliability (at the cost of higher latencies), enable ML-based channel hopping:
 ```c
