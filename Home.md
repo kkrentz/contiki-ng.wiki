@@ -81,7 +81,7 @@ The secure version of CSL features:
 
 # TODOs
 
-- Skip wake-up sequence when communicating with always-on motes
+- Skip wake-up sequence when communicating with always-on nodes
 - Autoconfigure CCA threshold and output power
 
 # Further Reading
