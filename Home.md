@@ -83,5 +83,5 @@ The secure version of CSL features:
 - Autoconfigure CCA threshold and output power
 
 # Further Reading
-- [Standards-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
+- [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
 - [Secure CSL](https://doi.org/10.25932/publishup-43930)
