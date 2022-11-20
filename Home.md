@@ -59,7 +59,7 @@ An autoconfiguration of these parameters is planned.
 # Features
 
 The secure version of CSL features:
-- Low base energy consumption, e.g., 0.5% duty cycle when waking up 8 times per second
+- Low base energy consumption, e.g., 0.5% duty cycle when waking up eight times per second
 - Low energy consumption at the sender side by learning the wake-up times of neighboring nodes, as well as the clock drifts compared to neighboring nodes
 - Burst forwarding for better throughput
 - (ML-based) channel hopping and acknowledged broadcast frames for higher reliability
