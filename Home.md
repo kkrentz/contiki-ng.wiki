@@ -63,7 +63,8 @@ The secure version of CSL features:
 - High MAC layer security
   - Authentication and encryption of frames via pairwise session keys
   - Strong freshness, i.e., even delayed frames are recognized as replayed
-  - Denial-of-sleep-resilient medium access control and pairwise session key establishment
+  - Denial-of-sleep-resilient medium access control
+  - Denial-of-sleep-resilient pairwise session key establishment
 
 # Code structure
 
