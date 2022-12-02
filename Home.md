@@ -76,7 +76,9 @@ The secure version of CSL features:
 
 # TODOs
 
-- Support for `macCslInterval!=0` (secure data request frames by echoing the truncated bits of the received OTP)
+- Support for `macCslInterval!=0`
+  - Consumes more energy, but some platforms do not support `macCslInterval=0`
+  - For securing data request frames, we may echo truncated OTP bits
 - Autoconfigure CCA threshold
 - Autoconfigure output power
 
