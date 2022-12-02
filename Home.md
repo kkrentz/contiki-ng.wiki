@@ -76,8 +76,9 @@ The secure version of CSL features:
 
 # TODOs
 
-- Skip wake-up sequence when communicating with always-on nodes
-- Autoconfigure CCA threshold and output power
+- Support for `macCslInterval!=0` (secure data request frames by echoing the truncated bits of the received OTP)
+- Autoconfigure CCA threshold
+- Autoconfigure output power
 
 # Further Reading
 - [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
