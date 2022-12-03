@@ -76,7 +76,7 @@ The secure version of CSL features:
 
 # TODOs
 
--  Currently, this CSL implementation is limited to `macCslInterval=0`. This is to obviate data request frames and to minimize the duration of periodic wake ups. However, some platforms do not support `macCslInterval=0`. `macCslInterval!=0` is hence desirable. For securing data request frames, we may echo truncated OTP bits
+-  Currently, this CSL implementation is limited to `macCslInterval=0`. This is to obviate data request frames and to minimize the duration of periodic wake ups. However, some platforms do not support `macCslInterval=0`. Support for `macCslInterval!=0` is hence desirable. For securing data request frames, we may echo truncated OTP bits
 - Autoconfigure CCA threshold
 - Autoconfigure output power
 
