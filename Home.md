@@ -1,6 +1,6 @@
 # CSL
 
-CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of wake-up frames prior to an actual payload frame. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin. Note that this CSL implementation is currently limited to `macCslInterval=0`. This is to obviate data request frames and to minimize the duration of periodic wake ups.
+CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of wake-up frames prior to an actual payload frame. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin.
 
 # Configuration
 
@@ -76,9 +76,7 @@ The secure version of CSL features:
 
 # TODOs
 
-- Support for `macCslInterval!=0`
-  - Consumes more energy, but some platforms do not support `macCslInterval=0`
-  - For securing data request frames, we may echo truncated OTP bits
+-  Currently, this CSL implementation is limited to `macCslInterval=0`. This is to obviate data request frames and to minimize the duration of periodic wake ups. However, some platforms do not support `macCslInterval=0`. `macCslInterval!=0` is hence desirable. For securing data request frames, we may echo truncated OTP bits
 - Autoconfigure CCA threshold
 - Autoconfigure output power
 
