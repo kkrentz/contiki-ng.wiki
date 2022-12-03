@@ -81,9 +81,6 @@ The secure version of CSL features:
   - For securing data request frames, we may echo truncated OTP bits
 - Autoconfigure CCA threshold
 - Autoconfigure output power
-- Scheduling like in TSCH
-  - Network-wide time synchronization can be realized by sharing local information about the wake-up times of neighboring nodes
-  - This will allow us to adopt scheduling algorithms invented for TSCH
 
 # Further Reading
 - [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
