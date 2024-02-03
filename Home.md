@@ -83,3 +83,4 @@ HPI-MAC features:
 ## Further Reading
 - [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
 - [HPI-MAC](https://doi.org/10.25932/publishup-43930)
+- [ML-based Channel Hopping](https://doi.org/10.1007/978-3-030-98978-1_3)
