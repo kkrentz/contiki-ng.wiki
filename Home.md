@@ -38,7 +38,7 @@ For better reliability (at the cost of higher latencies), enable ML-based channe
 ```
 By default, blind channel hopping is used.
 
-## Troubleshooting
+### Troubleshooting
 
 Two parameters might need to be adapted to your radio environment:
 
@@ -55,7 +55,7 @@ HPI-MAC features:
 - Low base energy consumption, e.g., 0.5% duty cycle when waking up eight times per second
 - Low energy consumption at the sender side by learning the wake-up times of neighboring nodes, as well as the clock drifts compared to neighboring nodes
 - Burst forwarding for better throughput
-- ML-based or blind channel hopping and acknowledged broadcast frames for higher reliability
+- ML-based channel hopping and acknowledged broadcast frames for higher reliability
 - High MAC layer security
   - Authentication and encryption of frames via pairwise session keys
   - Strong freshness, i.e., even delayed frames are recognized as replayed
