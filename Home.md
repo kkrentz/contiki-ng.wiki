@@ -82,4 +82,4 @@ HPI-MAC features:
 
 ## Further Reading
 - [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
-- [Secure CSL](https://doi.org/10.25932/publishup-43930)
+- [HPI-MAC](https://doi.org/10.25932/publishup-43930)
