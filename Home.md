@@ -1,12 +1,12 @@
-# CSL
+# Coordinated Sampled Listening (CSL)
 
 CSL is a standardized MAC protocol for IEEE 802.15.4 networks. Its rationale is to send a stream of wake-up frames prior to an actual payload frame. Each wake-up frame essentially contains the time when the transmission of the payload frame will begin. This hint enables the receiver of a wake-up frame to sleep until the transmission of the payload frame is about to begin.
 
-# Configuration
+## Configuration
 
 There are two main ways to use this CSL implementation. First, it is possible to adhere to the IEEE 802.15.4 standard. However, due to security vulnerabilities (even when enabling IEEE 802.15.4 security), this configuration is only meant for testing and research purposes. Second, it is possible to enable additional security measures.
 
-## IEEE 802.15.4-Compliant CSL
+### IEEE 802.15.4-Compliant CSL
 
 For the standards-compliant configuration, add the following line to your `project-conf.h`
 ```c
@@ -19,9 +19,9 @@ Finally, in your Makefile, insert:
 MAKE_MAC = MAKE_MAC_CSL
 ```
 
-## Secure CSL
+### Hasso Plattner Institute MAC (HPI-MAC)
 
-For the secure configuration, add the following two lines to your `project-conf.h`:
+For the secure configuration, aka HPI-MAC, add the following two lines to your `project-conf.h`:
 ```c
 #define CSL_CONF_COMPLIANT 0
 #include "net/mac/csl/csl-autoconf.inc"
@@ -49,9 +49,9 @@ Two parameters might need to be adapted to your radio environment:
 #define CSL_CONF_OUTPUT_POWER (0) /* dBm */
 ```
 
-# Features
+## Features
 
-The secure version of CSL features:
+HPI-MAC features:
 - Low base energy consumption, e.g., 0.5% duty cycle when waking up eight times per second
 - Low energy consumption at the sender side by learning the wake-up times of neighboring nodes, as well as the clock drifts compared to neighboring nodes
 - Burst forwarding for better throughput
@@ -62,24 +62,24 @@ The secure version of CSL features:
   - Denial-of-sleep-resilient medium access control
   - Denial-of-sleep-resilient pairwise session key establishment
 
-# Code structure
+## Code structure
 
 - [os/services/akes](https://github.com/kkrentz/contiki-ng/tree/master/os/services/akes)
   - Contains the adaptive key establishment scheme (AKES)
 - [os/net/mac/csl](https://github.com/kkrentz/contiki-ng/tree/master/os/net/mac/csl)
   - Contains the CSL MAC protocol
 
-# Supported Platforms
+## Supported Platforms
 
 - CC2538-based platforms
 - [Cooja](https://github.com/kkrentz/cooja) motes
 
-# TODOs
+## TODOs
 
 -  Currently, this CSL implementation is limited to `macCslInterval=0`. This is to obviate data request frames and to minimize the duration of periodic wake ups. However, some platforms do not support `macCslInterval=0`. Support for `macCslInterval!=0` is hence desirable. For securing data request frames, we may echo truncated OTP bits
 - Autoconfigure CCA threshold
 - Autoconfigure output power
 
-# Further Reading
+## Further Reading
 - [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
 - [Secure CSL](https://doi.org/10.25932/publishup-43930)
