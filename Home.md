@@ -79,6 +79,7 @@ HPI-MAC features:
 -  Currently, this CSL implementation is limited to `macCslInterval=0`. This is to obviate data request frames and to minimize the duration of periodic wake ups. However, some platforms do not support `macCslInterval=0`. Support for `macCslInterval!=0` is hence desirable. For securing data request frames, we may echo truncated OTP bits
 - Autoconfigure CCA threshold
 - Autoconfigure output power
+- Disable or accelerate wake ups on mains-powered devices, such as border routers
 
 ## Further Reading
 - [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
