@@ -49,7 +49,7 @@ Two parameters might need to be adapted to your radio environment:
 #define CSL_CONF_OUTPUT_POWER (0) /* dBm */
 ```
 
-Collisions may also occur when using a laptop together with a USB hub. It seems that OpenMotes may not get enough current in this scenario. To fix this, either plug in the power cable of your laptop or connect your OpenMotes without a USB hub.
+Collisions may also occur when using a laptop together with a USB hub. It seems that OpenMotes do not get enough current in this scenario. To fix this, either plug in the power cable of your laptop or connect your OpenMotes without a USB hub.
 
 ## Features
 
