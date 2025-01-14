@@ -49,6 +49,8 @@ Two parameters might need to be adapted to your radio environment:
 #define CSL_CONF_OUTPUT_POWER (0) /* dBm */
 ```
 
+Collisions may also occur when using a laptop together with a USB hub. Apparently, this is because insufficient current is supplied to OpenMotes. To resolve this, either plug in the power supply of your laptop or connect your OpenMotes directly to the laptop.
+
 ## Features
 
 HPI-MAC features:
