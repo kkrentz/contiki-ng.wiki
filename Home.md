@@ -83,7 +83,6 @@ HPI-MAC features:
 - Autoconfigure CCA threshold
 - Autoconfigure output power
 - Disable or accelerate wake ups on mains-powered devices, such as border routers
-- The decision to perform duty cycles and transmissions was probably not the best because it prevents a seamless integration with Contiki-NG. A possible way forward is to extend process.c to prioritize hard real-time processes.
 
 ## Further Reading
 - [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
