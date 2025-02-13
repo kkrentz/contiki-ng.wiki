@@ -85,6 +85,6 @@ HPI-MAC features:
 - Disable or accelerate wake ups on mains-powered devices, such as border routers
 
 ## Further Reading
-- [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
+- [IEEE 802.15.4-compliant CSL](https://standards.ieee.org/ieee/802.15.4/11041/)
 - [HPI-MAC](https://doi.org/10.25932/publishup-43930)
 - [ML-based Channel Hopping](https://doi.org/10.1007/978-3-030-98978-1_3)
