@@ -78,10 +78,12 @@ HPI-MAC features:
 
 ## TODOs
 
--  Currently, this CSL implementation is limited to `macCslInterval=0`. This is to obviate data request frames and to minimize the duration of periodic wake ups. However, some platforms do not support `macCslInterval=0`. Support for `macCslInterval!=0` is hence desirable. For securing data request frames, we may echo truncated OTP bits
+- Support for CC13x4/CC26x4 is under way
+- Currently, this CSL implementation is limited to `macCslInterval=0`. This is to obviate data request frames and to minimize the duration of periodic wake ups. However, some platforms do not support `macCslInterval=0`. Support for `macCslInterval!=0` is hence desirable. For securing data request frames, we may echo truncated OTP bits
 - Autoconfigure CCA threshold
 - Autoconfigure output power
 - Disable or accelerate wake ups on mains-powered devices, such as border routers
+- The decision to perform duty cycles and transmissions was probably not the best because it prevents a seamless integration with Contiki-NG. A possible way forward is to coordinate with the process scheduler so as to obviate the need for locking and local packetbufs.
 
 ## Further Reading
 - [IEEE 802.15.4-compliant CSL](https://ieeexplore.ieee.org/document/9144691)
